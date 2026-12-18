@@ -278,6 +278,7 @@ defaults:
       comments: # true
       share: true
       related: true
+      ai_generated: true # 본문 위 AI 작성 안내. 직접 쓴 글은 front matter에서 false
   # _pages
   - scope :
       path : "_pages"
