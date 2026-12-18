@@ -5,5 +5,9 @@ search: false
 
 @charset "utf-8";
 
+// contrast 스킨의 원색 빨강·파랑 대신 인디고 하나로 통일
+$primary-color: #4f46e5;
+$link-color: #4f46e5;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
