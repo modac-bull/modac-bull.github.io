@@ -29,3 +29,18 @@ gem을 저장소 밖에 설치하려면 `BUNDLE_PATH`를 지정합니다. 예: `
 ## 배포
 
 `main` 브랜치가 그대로 https://modac-bull.github.io 에 배포됩니다.
+
+글은 PR로 올립니다. PR마다 금지어 검사(`scripts/guard.sh`)와 `jekyll build`가 돌고, `main`에 머지되면 같은 금지어 검사를 다시 통과해야 배포됩니다(`.github/workflows/pages.yml`). 금지어 목록은 저장소에 두지 않고 Actions secret `BLOG_BLOCKLIST`에 있습니다.
+
+### 커밋 전 금지어 검사 (선택)
+
+로컬에 금지어 노트가 있으면, 스테이징된 내용을 커밋 전에 같은 규칙으로 검사할 수 있습니다. 노트의 ` ```blocklist ` 블록을 읽습니다.
+
+```sh
+hook="$(git rev-parse --git-path hooks)/pre-commit"
+cat > "$hook" <<'HOOK'
+#!/bin/sh
+BLOG_BLOCKLIST_FILE="<금지어 노트 경로>" exec scripts/guard.sh --local
+HOOK
+chmod +x "$hook"
+```
