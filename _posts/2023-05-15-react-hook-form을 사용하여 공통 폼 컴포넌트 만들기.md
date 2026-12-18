@@ -1,6 +1,6 @@
 ---
 title: react-hook-form을 사용하여 공통 폼 컴포넌트 만들기
-exerpt: "리액트 프로젝트에서 react-hook-form을 활용하여 공통 폼 컴포넌트 만들기"
+excerpt: "리액트 프로젝트에서 react-hook-form을 활용하여 공통 폼 컴포넌트 만들기"
 last_modified_at: 2023-05-15T20:38:06
 header:
   teaser: "assets/images/teaser-image1.png"

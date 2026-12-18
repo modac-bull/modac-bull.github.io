@@ -1,6 +1,6 @@
 ---
 title: "Twin + Vite + Emotion + TypeScript로 모던 웹 프로젝트 구축하기"
-exerpt: "이 글에서는 Twin, Vite, Emotion, 그리고 TypeScript를 함께 사용하여 모던 웹 프로젝트를 구성하는 방법, 이러한 구성의 특징, 그리고 이 구성을 선택한 이유에 대해 알아봅니다."
+excerpt: "이 글에서는 Twin, Vite, Emotion, 그리고 TypeScript를 함께 사용하여 모던 웹 프로젝트를 구성하는 방법, 이러한 구성의 특징, 그리고 이 구성을 선택한 이유에 대해 알아봅니다."
 last_modified_at: 2023-05-03T22:02:06
 header:
   teaser: "assets/images/teaser-image1.png"
