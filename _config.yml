@@ -20,7 +20,7 @@ title                    : "modac-blog"
 title_separator          : "&#124;"
 subtitle                 : "AI 에이전트와 일하는 프론트엔드 개발 기록" # site tagline that appears below site title in masthead
 name                     : "이지훈"
-description              : "modac-blog - 이지훈 - AI 에이전트와 일하는 프론트엔드 개발자. 일을 에이전트에게 나눠 맡기고, 결과는 검증할 가설로 받아 실측으로 다시 판정하는 과정을 기록합니다."
+description              : "modac-blog - 이지훈 - AI 에이전트와 일하는 프론트엔드 개발자. 사용자가 어디서 막히는지 먼저 가설로 적고 설계하며, 에이전트에게 맡긴 결과도 검증할 가설로 받아 실측으로 다시 판정하는 과정을 기록합니다."
 url                      : https://modac-bull.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : modac-bull/modac-bull.github.io.git # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -106,7 +106,7 @@ analytics:
 author:
   name             : "이지훈"
   avatar           : /assets/images/logo.png # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "AI 에이전트와 일하는 프론트엔드 개발자입니다. <br> 일은 에이전트에게 나눠 맡기고, 결과는 검증할 가설로 받아 실측으로 다시 판정합니다."
+  bio              : "AI 에이전트와 일하는 프론트엔드 개발자입니다. <br> 사용자가 어디서 막히는지 먼저 가설로 적고 설계합니다. 일은 에이전트에게 나눠 맡기고, 결과는 검증할 가설로 받아 실측으로 다시 판정합니다."
   location         : "서울"
   email            : "ljhljh211@naver.com"
   links:
@@ -165,6 +165,11 @@ exclude:
   - tmp
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
+  - banner.js
+  - minimal-mistakes-jekyll.gemspec
+  - staticman.yml
+  - README.md
+  - .code-review-graph
 keep_files:
   - .git
   - .svn
@@ -202,7 +207,7 @@ sass:
 permalink: /:categories/:title/
 paginate: 5 # amount of posts to show
 paginate_path: /page:num/
-timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Seoul # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins (previously gems:)
