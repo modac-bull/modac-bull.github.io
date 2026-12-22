@@ -5,8 +5,8 @@ excerpt: "이 글에서는 Twin, Vite, Emotion, 그리고 TypeScript를 함께 �
 last_modified_at: 2023-05-03T22:02:06
 header:
   teaser: "assets/images/teaser-image1.png"
-  overlay_image: /assets/images/teaser-full-width.png
-  overlay_filter: 0.1 # same as adding an opacity of 0.5 to a black background
+  overlay_image: /assets/images/hero/hero-01.jpg
+  overlay_filter: 0.4
   caption: "instagram. @modacbull"
 categories:
   - settings

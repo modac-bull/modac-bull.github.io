@@ -5,8 +5,8 @@ excerpt: "리액트 프로젝트에서 react-hook-form을 활용하여 공통 �
 last_modified_at: 2023-05-15T20:38:06
 header:
   teaser: "assets/images/teaser-image1.png"
-  overlay_image: /assets/images/teaser-full-width.png
-  overlay_filter: 0.1 # same as adding an opacity of 0.5 to a black background
+  overlay_image: /assets/images/hero/hero-02.jpg
+  overlay_filter: 0.4
   caption: "instagram. @modacbull"
 categories:
   - react
