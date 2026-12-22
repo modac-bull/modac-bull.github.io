@@ -26,6 +26,17 @@ bundle exec jekyll build
 
 gem을 저장소 밖에 설치하려면 `BUNDLE_PATH`를 지정합니다. 예: `BUNDLE_PATH=/tmp/blog-bundle bundle install`. 이후 `bundle exec`에도 같은 값을 줍니다.
 
+## 글별 OG 이미지
+
+새 글을 쓰면 SNS 미리보기용 이미지(1200×630, 제목·카테고리)를 만들어 함께 커밋합니다. 로컬 Chrome과 Noto Sans KR 폰트로 렌더합니다.
+
+```sh
+node scripts/og-images.mjs          # 이미지가 없는 글만 생성
+node scripts/og-images.mjs --force  # 제목을 바꿨을 때 전부 다시 생성
+```
+
+결과는 `assets/images/og/<파일명 slug>.png`이고, `_includes/seo.html`이 같은 규칙으로 찾아 `og:image`에 씁니다. 이미지가 없는 글은 `header.overlay_image`가 대신 쓰입니다. 특정 글만 다른 이미지를 쓰려면 front matter에 `header.og_image`를 지정합니다.
+
 ## 배포
 
 `main` 브랜치가 그대로 https://modac-bull.github.io 에 배포됩니다.

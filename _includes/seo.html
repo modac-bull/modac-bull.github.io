@@ -32,7 +32,12 @@
   {%- assign author_twitter = author.twitter | replace: "@", "" -%}
 {%- endif -%}
 
-{%- assign page_large_image = page.header.og_image | default: page.header.overlay_image | default: page.header.image | absolute_url -%}
+{%- comment -%} 글별 OG 이미지: scripts/og-images.mjs 가 같은 slug 규칙으로 만든다. 없으면 기존 순서로 대체 {%- endcomment -%}
+{%- if page.collection == "posts" -%}
+  {%- assign generated_og_path = page.path | split: "/" | last | replace: ".md", "" | slugify | prepend: "/assets/images/og/" | append: ".png" -%}
+  {%- assign generated_og = site.static_files | where: "path", generated_og_path | first -%}
+{%- endif -%}
+{%- assign page_large_image = page.header.og_image | default: generated_og.path | default: page.header.overlay_image | default: page.header.image | absolute_url -%}
 {%- assign page_large_image = page_large_image | escape -%}
 
 {%- assign page_teaser_image = page.header.teaser | default: site.og_image | absolute_url -%}
