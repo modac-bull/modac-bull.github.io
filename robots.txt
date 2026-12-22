@@ -1,2 +1,4 @@
 User-agent: *
-Allow:/
+Allow: /
+
+Sitemap: https://modac-bull.github.io/sitemap.xml
