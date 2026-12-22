@@ -4,7 +4,7 @@ excerpt: "화면 일부를 html2canvas로 캡처해 PDF로 내보내면서 만�
 last_modified_at: 2026-12-18T00:00:00
 header:
   teaser: "assets/images/teaser-image1.png"
-  overlay_image: /assets/images/teaser-full-width.png
+  overlay_image: /assets/images/hero/hero-07.jpg
   overlay_filter: 0.1 # same as adding an opacity of 0.5 to a black background
   caption: "instagram. @modacbull"
 categories:

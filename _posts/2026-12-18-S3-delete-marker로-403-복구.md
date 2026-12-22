@@ -4,7 +4,7 @@ excerpt: "배포 뒤 페이지의 JS 파일이 403으로 막혔다. 권한 문�
 last_modified_at: 2026-12-18T00:00:00
 header:
   teaser: "assets/images/teaser-image1.png"
-  overlay_image: /assets/images/teaser-full-width.png
+  overlay_image: /assets/images/hero/hero-02.jpg
   overlay_filter: 0.1 # same as adding an opacity of 0.5 to a black background
   caption: "instagram. @modacbull"
 categories:
