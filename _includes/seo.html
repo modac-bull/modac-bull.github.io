@@ -10,6 +10,7 @@
   {%- assign seo_title = page.title | append: " " | append: title_separator | append: " " | append: site.title -%}
 {%- endif -%}
 
+{%- assign seo_title = page.seo_title | default: seo_title -%}
 {%- if seo_title -%}
   {%- assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once -%}
 {%- endif -%}
@@ -135,7 +136,8 @@
       "logo": {{ site_og_image | jsonify }}{% endif %}
     {% else %}
       "@type": "Person",
-      "name": {{ site.social.name | default: site.name | jsonify }},
+      "name": {{ site.social.name | default: site.name | jsonify }},{% if site.social.job_title %}
+      "jobTitle": {{ site.social.job_title | jsonify }},{% endif %}
       "url": {{ '/' | absolute_url |jsonify }}{% if site.social.links %},
       "sameAs": {{ site.social.links | jsonify }}{% endif %}
     {% endif %}

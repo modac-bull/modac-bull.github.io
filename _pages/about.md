@@ -1,5 +1,7 @@
 ---
 title: "About"
+seo_title: "About &#124; 프론트엔드 개발자 이지훈"
+excerpt: "프론트엔드 개발자 이지훈입니다. React·Next.js·TypeScript로 B2B 업무 도구와 웹 SaaS 프론트엔드를 만들고, AI 에이전트에게 맡긴 결과를 실측으로 검증하며 일합니다."
 permalink: /about/
 ---
 

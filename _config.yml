@@ -20,7 +20,7 @@ title                    : "modac-blog"
 title_separator          : "&#124;"
 subtitle                 : "AI 에이전트와 일하는 프론트엔드 개발 기록" # site tagline that appears below site title in masthead
 name                     : "이지훈"
-description              : "modac-blog - 이지훈 - AI 에이전트와 일하는 프론트엔드 개발자. 사용자가 어디서 막히는지 먼저 가설로 적고 설계하며, 에이전트에게 맡긴 결과도 검증할 가설로 받아 실측으로 다시 판정하는 과정을 기록합니다."
+description              : "프론트엔드 개발자 이지훈의 기술 블로그. AI 에이전트와 일하는 프론트엔드 개발자로서, 사용자가 어디서 막히는지 먼저 가설로 적고 설계하며, 에이전트에게 맡긴 결과도 검증할 가설로 받아 실측으로 다시 판정하는 과정을 기록합니다."
 url                      : https://modac-bull.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : modac-bull/modac-bull.github.io.git # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -92,7 +92,10 @@ og_image                 : /assets/images/teaser-v2.png # Open Graph/Twitter def
 social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
+  job_title              : "프론트엔드 개발자"
   links: # An array of links to social media profiles
+    - "https://github.com/modac-bull"
+    - "https://instagram.com/modacbull"
 
 # Analytics
 analytics:
